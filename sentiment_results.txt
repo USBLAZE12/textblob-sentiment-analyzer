@@ -1,0 +1,27 @@
+Input: shut up
+Sentiment: Neutral
+
+Input: fuck off
+Sentiment: Negative
+
+Input: i am good
+Sentiment: Positive
+
+Input: fuck of
+Sentiment: Negative
+
+Input: i am good
+Sentiment: Positive
+
+Input: fuck off i am good
+Sentiment: Positive
+
+Input: i like you
+Sentiment: Neutral
+
+Input: shut upp
+Sentiment: Neutral
+
+Input: fuck
+Sentiment: Negative
+
